@@ -33,3 +33,12 @@ Operating profit = revenue minus operating expenses. Profit variance = actual pr
 
 ## Limitations
 No cash flow, balance sheet, tax, financing or validated forecast. Power BI documentation is not a native PBIX report. All results are illustrative.
+
+
+## Project governance and documentation
+
+- [Business and functional requirements, technical design, SOP and UAT](docs/portfolio-standard.md)
+- [Contribution guidelines](CONTRIBUTING.md)
+- [Change history](CHANGELOG.md)
+
+Documentation is maintained alongside the implementation. Unverified execution and acceptance checks are explicitly marked in the project documentation.
